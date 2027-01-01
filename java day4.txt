@@ -1,0 +1,161 @@
+Help4Code programs
+*progrm 4
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        int rem,sum=0;
+        Scanner sc = new Scanner(System.in);
+        int n=sc.nextInt();
+        while(n>0){
+            rem=n%10;
+            sum=sum+rem;
+            n=n/10;
+        }
+        System.out.println(sum);
+    }
+}
+
+
+*program 5
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+       int n=sc.nextInt();
+       for(int i=n;i>=1;i--){
+        System.out.println(i);
+       }
+    }
+}
+
+*program 6
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+       int n=sc.nextInt();
+       int exp=sc.nextInt();
+       int n1=n*n;
+       if(exp==0){
+        System.out.println("1");
+       }else{
+       for(int i=1;i<exp-1;i++){
+        n1=n1*n;
+       }
+       System.out.println(n1);
+       }
+    }
+}
+
+---------------------------------Class Task-------------------------------
+*program 7
+class Test implements I1 {
+    public void m1(){
+        System.out.println("abstract method");
+    }
+    public static void main(String[] args) {
+        Test t=new Test();
+        t.m1();
+        t.m2();
+        I1.m3();
+    }
+}
+interface I1 {
+    void m1();
+    default void m2(){
+        System.out.println("default method");
+    }
+    static void m3(){
+        System.out.println("static method");
+    }
+}
+
+*program 8
+//program for abstract and non-abstract methods
+class Myjava extends Test {
+   void m1(){
+       System.out.println("m1 abstract method");
+   }
+    public static void main(String[] args) {
+       Myjava t=new Myjava();
+        t.m1();
+        t.m4();
+    }
+}
+abstract class Test {
+    abstract void m1();
+    void m4(){
+        System.out.println("m4 non-abstract method");
+    }
+}
+
+*program 9
+
+class Myjava extends Test2 {
+   void m3(){
+       System.out.println("m3 method");
+   }
+    public static void main(String[] args) {
+       Myjava t=new Myjava();
+        t.m1();
+        t.m2();
+        t.m3();
+        t.m4();
+    }
+}
+abstract class Test {
+    abstract void m1();
+    abstract void m2();
+    abstract void m3();
+    void m4(){
+        System.out.println("m4 method");
+    }
+}
+abstract class Test1 extends Test {
+    void m1(){
+        System.out.println("m1 method");
+    }
+}
+abstract class Test2 extends Test1 {
+    void m2(){
+        System.out.println("m2 method");
+    }
+}
+
+*program 10
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+----------------------------------------------------------------------
+*Interface and java features:
+*Marker interfce:
+does not contain any method.
+it is an empty interface.
+inside the interface we can write method inside but that method must starts with 'default'.
+java program can be executed without main till JAVA7
+after JAVA7 main method is important.(JAVA8)
+---Why main method in java?
+---main method provides the callable environment to call user define method and 
+predefine methods in java.
+if interfaces contains same default method then
+we can override that method in implementation class.
+**********abstract class*******
+we can declaire the main method in abstract class 
+also we can declaire constructor in abstract class.
+

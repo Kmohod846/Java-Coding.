@@ -1,0 +1,306 @@
+*Program 24
+
+class Myjava3 
+{
+public static void main(String args[])
+{
+String str="help4cose";
+System.out.println(str);
+
+String str1= new String("hepl4code");
+System.out.println(str1);
+
+char[]
+ch={'h','e','l','p','4','c','o','d','e'};
+String str3=new String(ch);
+System.out.println(str);
+
+char[ ] ch1={'a','s','h','i','s','h','e','l','p','4','c','o','d','e'};
+String str4=new String(ch1,2,8);
+System.out.println(str4);
+ 
+byte[] b={65,66,67,68,69,70};
+String str5=new String(b);
+System.out.println(str5);
+
+}
+}
+
+*Program 25
+class Myjava3 
+{
+public static void main(String args[])
+{
+String s="help4code";
+char ch[]=s.toCharArray();
+String res=" ";
+for(int i=0;i<s.length();i++)
+{
+res=ch[i]+res;
+
+}
+System.out.println(res);
+}
+
+}
+*Program 26
+class Myjava3 
+{
+public static void main(String args[])
+{
+String s="help4code";
+char ch[]=s.toCharArray();
+String res=" ";
+for(int i=0;i<s.length();i++)
+{
+if(ch[i]=='a' || ch[i]=='e' || ch[i]=='i' || ch[i]=='o' || ch[i]=='u')
+{
+res=res+ch[i];
+}
+
+}
+System.out.println(res);
+}
+
+}
+*Program 27
+class Student{
+public  void show()
+{
+System.out.println("Name = Ashish");
+System.out.println("ID = 104");
+
+}
+
+}
+class Myjava4{
+public static void main(String args[])
+{
+
+Student s=new Student();
+s.show();
+new Student().show();
+}
+}
+*Program 28
+class Student{
+int sid;
+String name;
+public Student()
+{
+System.out.println("Default Constructor");
+name ="ashish";
+sid=101;
+
+}
+public  void show()
+{
+System.out.println("Name = Ashish");
+System.out.println("ID = 104");
+
+}
+
+}
+class Myjava4{
+public static void main(String args[])
+{
+
+Student s=new Student();
+s.show();
+
+}
+}
+*Program 30
+// Inheritance.
+
+class Main {
+    public static void main(String[] args) {
+        B obj=new B();
+        obj.showA();
+        obj.showB();
+    }
+}
+class A{
+public void showA()
+    {
+        System.out.println("Class A");
+    }
+    
+}
+class B extends A{
+public void showB()
+    {
+        System.out.println("Class B");
+    }
+    
+}
+*Program 31
+class Student{
+int sid;
+String name;
+public Student(int id,String sname)
+{
+System.out.println("parameterised Constructor");
+name =sname;
+sid=id;
+
+}
+public  void show()
+{
+System.out.println("Name = "+name);
+System.out.println("sid = "+sid);
+
+}
+
+}
+class Myjava4{
+public static void main(String args[])
+{
+
+Student s=new Student(101,"khushali");
+s.show();
+
+}
+}
+*Program 32
+// Inheritance.
+
+class Main {
+    public static void main(String[] args) {
+        C obj=new C();
+        obj.showA();
+        obj.showB();
+        obj.showC();
+    }
+}
+class A{
+public void showA()
+    {
+        System.out.println("Class A");
+    }
+    
+}
+class B extends A{
+public void showB()
+    {
+        System.out.println("Class B");
+    }
+    
+}
+class C extends B{
+public void showC()
+    {
+        System.out.println("Class C");
+    }
+    
+}
+*Program 33
+// Inheritance.
+
+class Main {
+    public static void main(String[] args) {
+        B obj=new B();
+        obj.showB();
+        obj.showD();
+        A obj1 =new A();
+        obj1.showA();
+        obj1.showD();
+        
+    }
+}
+class D{
+    public void showD()
+    {
+        System.out.println("Class D");
+    }
+    
+}
+class A extends D{
+public void showA()
+    {
+        System.out.println("Class A");
+    }
+    
+}
+class B extends D{
+public void showB()
+    {
+        System.out.println("Class B");
+    }
+    
+}
+
+*Program 34
+// Method overloading
+
+class Main {
+    public static void main(String[] args) {
+        Addition a=new Addition();
+        a.add(11,22);
+        a.add(33,44,55);
+        
+    }
+}
+class Addition{
+    public void add (int a ,int b)
+    {
+        System.out.println(a+b);
+    }
+    public void add (int a ,int b,int c)
+    {
+        System.out.println(a+b+c);
+    }
+}
+
+
+*Program 35
+// super
+
+class Main {
+    public static void main(String[] args) {
+        Child c=new Child();
+        c.bike();
+        
+    }
+}
+class Parent{
+    int speed=80;
+    public void bike ()
+    {
+        System.out.println("Splender");
+    }
+    
+}
+class Child  extends Parent{
+    int speed=60;
+    public void bike ()
+    {
+        System.out.println("HB "+super.speed);
+    }
+}
+
+*Program 36
+// super
+
+class Main {
+    public static void main(String[] args) {
+        Child c=new Child();
+        c.bike();
+        
+    }
+}
+class Parent{
+    int speed=80;
+    public void bike ()
+    {
+        System.out.println("Splender");
+    }
+    
+}
+class Child  extends Parent{
+    int speed=60;
+    public void bike ()
+    {
+        System.out.println("HB "+speed);
+    }
+}

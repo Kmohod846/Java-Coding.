@@ -1,0 +1,199 @@
+*program 1
+class Name {
+     public static void main(String[] args) {
+        int a=5, b=2;
+         float res1=a/b;
+         System.out.println("res ="+res1);
+         float res2=(float)a/b;
+         System.out.println("res ="+res2);
+    }
+}
+
+*program 2
+//find last digit of no.
+class Name {
+   public static void main(String[] args) {
+      int no=123;
+      int res=no%10;
+      System.out.println("res= "+res);
+   }
+}
+
+*program 3
+//sum of 2 digit number
+class Name {
+   public static void main(String[] args) {
+      int no=45;
+      int n1=no%10; //5
+      int n2=no/10; //4
+      int res=n1+n2; //4+5=9
+      System.out.println("res= "+res); //9
+   }
+}
+
+*program 4
+//sum of 3 digit number
+class Name {
+   public static void main(String[] args) {
+      int no=456;
+      int n1=no%10; //6
+      no=no/10; //45
+      int n2=no%10; //5
+      no=no/10; //4
+      int n3=no%10;
+      int res=n1+n2+n3; 
+      System.out.println("res= "+res); 
+   }
+}
+
+*program 5
+//sum of 5 digit number 
+   class Na {
+      public static void main(String[] args) {
+         int no=67894;
+      int n1=no%10; //4
+      no=no/10; //6789
+      int n2=no%10; //9
+      no=no/10; //678
+      int n3=no%10; //8
+      no=no/10; //67
+         int n4=no%10; //7
+         no=no/10; //6
+         int n5=no%10;
+      int res=n1+n2+n3+n4+n5; 
+      System.out.println("res= "+res); 
+      }
+   } 
+
+*program 6
+//reverse of 5 digit number 
+   class Name {
+      public static void main(String[] args) {
+         int no=67894;
+      int n1=no%10; //4
+      no=no/10; //6789
+      int n2=no%10; //9
+      no=no/10; //678
+      int n3=no%10; //8
+      no=no/10; //67
+         int n4=no%10; //7
+         no=no/10; //6
+         int n5=no%10;
+      int res=n1*10000+n2*1000+n3*100+n4*10+n5*1; 
+      System.out.println("res= "+res); 
+      }
+   } 
+
+*program 7
+//reverse the number 
+   class Name {
+      public static void main(String[] args) {
+         int no=678;
+         int rem, rev=0;
+         while (no>0) {
+            rem=no%10;
+            rev=rev*10+rem;
+            no=no/10;
+         }
+      System.out.println(rev); 
+      }
+   } 
+
+*program 8
+//count no. of digits 
+   class Name {
+      public static void main(String[] args) {
+         int no=12345;
+         int count=0;
+         while (no>0) {
+            no=no/10;
+            count++;
+         }
+      System.out.println(count); 
+      }
+   } 
+
+*program 9
+//sum of digits 
+   class Name {
+      public static void main(String[] args) {
+         int no=12345;
+         int rem, sum=0;
+         while (no>0) {
+            rem=no%10;
+            sum=sum+rem;
+            no=no/10;
+         }
+      System.out.println(sum); 
+      }
+   } 
+
+*program 10
+//check no. is palindrome
+   class Name {
+      public static void main(String[] args) {
+         int no=12321;
+         int rem, rev=0;
+         int save=no;
+         while (no>0) {
+            rem=no%10;
+            rev=rev*10+rem;
+            no=no/10;
+         }
+         if (save==rev){
+            System.out.println("no. is palindrome");
+         }else{
+      System.out.println("no. is not palindrome");
+         }
+      }
+   } 
+
+*program 11
+//print palindromes that comes in numbers from 1 to 10000
+   class Name {
+      public static void main(String[] args) {
+         for(int i=1;i<=10000;i++){
+             int no=i;
+         int rem, rev=0;
+         int save=no;
+             while (no>0) {
+            rem=no%10;
+            rev=rev*10+rem;
+            no=no/10;
+         }
+         if (save==rev){
+            System.out.println(i);
+         }
+      }
+      }
+   }
+
+*program 12
+//check no. is armstrong
+   class Name {
+      public static void main(String[] args) {
+             int no=370;
+         int save=no;
+           int count=0;
+            //count logic
+            while (no>0) {
+               no=no/10;
+               count++;
+            }
+            no=save;
+           double sum=0;
+         int rem;
+            while (no>0) {
+               rem=no%10;
+               sum=sum+Math.pow(rem, count);
+                   no=no/10;
+            }
+         if (save==sum){
+            System.out.println("number is armstrong");
+         }
+         else {
+            System.out.println("number is not armstrong");
+         }
+      }
+      }
+   

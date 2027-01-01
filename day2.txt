@@ -1,0 +1,264 @@
+*program 13
+
+//Nested loop
+class  Myjava{
+ public static void main(String args[])
+{
+int i,j;
+for(i=1;i<=4;++i){
+for(j=1;j<=4;++j)
+{
+System.out.print(i);
+}
+System.out.println();
+}
+}
+}
+
+*program 14
+//Nested loop
+class  Myjava{
+ public static void main(String args[])
+{
+int i,j;
+int n=1;
+for(i=1;i<=4;++i){
+for(j=1;j<=4;++j)
+{
+System.out.print(n+"\t");
+n++;
+}
+System.out.println();
+}
+}
+}
+
+
+*program 15
+//Nested loop
+class  Myjava{
+ public static void main(String args[])
+{
+int i,j;
+char n=65;
+for(i=1;i<=4;++i){
+for(j=1;j<=4;++j)
+{
+System.out.print(n+"\t");
+n++;
+}
+System.out.println();
+}
+}
+}
+*Program 16
+//Nested loop
+class  Myjava{
+ public static void main(String args[])
+{
+int i,j;
+for(i=1;i<=4;++i){
+for(j=1;j<=i;++j)
+{
+System.out.print(i +" ");
+
+}
+System.out.println();
+}
+}
+}
+*Program 17
+//Nested loop
+class  Myjava{
+ public static void main(String args[])
+{
+int i,j;
+for(i=1;i<=4;++i){
+for(j=1;j<=i;++j)
+{
+System.out.print("*");
+
+}
+System.out.println();
+}
+}
+}
+*Program 18
+//Scanner function without parameter
+import java.util.Scanner;
+class  Myjava{
+public void add()
+{
+Scanner sc=new Scanner(System.in);
+System.out.println("Enter 2 values");
+
+int a=sc.nextInt();
+int b=sc.nextInt();
+int res=a+b;
+System.out.println("Res = "+res);
+
+}
+ public static void main(String args[])
+{
+
+Myjava m=new Myjava();
+m.add();
+}
+}
+*program 19
+//Scanner function with parameter and no return values
+import java.util.Scanner;
+class  Myjava{
+public void add(int x,int y)
+{
+
+int res=x+y;
+System.out.println("Res = "+res);
+
+}
+ public static void main(String args[])
+{
+Myjava m=new Myjava();
+Scanner sc=new Scanner(System.in);
+System.out.println("Enter 2 values");
+
+int a=sc.nextInt();
+int b=sc.nextInt();
+m.add(a,b);
+}
+}
+*Program 20
+//Scanner function with parameter and reutrn value
+import java.util.Scanner;
+class  Myjava{
+public int add(int x,int y)//dependends on the value which we are returning if it's int or float ...
+{
+
+int res=x+y;
+return res;
+
+}
+ public static void main(String args[])
+{
+Myjava m=new Myjava();
+Scanner sc=new Scanner(System.in);
+System.out.println("Enter 2 values");
+
+int a=sc.nextInt();
+int b=sc.nextInt();
+int res=m.add(a,b);
+System.out.println("Res = "+res);
+
+}
+}
+*program 21
+//Exceptions handling
+class  Myjava{
+ public static void main(String args[])
+{
+int a=5,b=0;
+try{
+System.out.println(a/b);
+}
+catch(Exception e)
+{
+System.out.println("can not divide by zero");
+}
+}
+}
+*Program 21
+import java.util.Scanner;
+//Exceptions handling
+class  Myjava{
+ public static void main(String args[])
+{
+int arr[]=new int[20];
+int sum=0;
+Scanner sc=new Scanner(System.in);
+System.out.println("Enter Array Size: ");
+int n=sc.nextInt();
+System.out.println("Enter Array Elements: ");
+for(int i=0;i<n;i++)
+{
+arr[i]=sc.nextInt();
+
+}
+for(int i=0;i<n;i++)
+{
+sum=sum+arr[i];
+
+}
+System.out.println("Sum Array elements : "+sum);
+}
+}
+*Program 22
+class Myclass{
+public static void main(String args[])
+{
+
+ int arr[] = {1, 2, 3, 4, 5, 6, 7, 8, 9};
+int max=arr[0];
+for(int i=1;i<arr.length;i++)
+{
+if(max<arr[i])
+{
+max=arr[i];
+}
+}
+System.out.println(max);
+}
+
+}
+*Program 22
+class Myclass{
+public static void main(String args[])
+{
+
+ int arr[] = {1, 2, 3, 4, 5, 6, 7, 8, 9};
+int min=arr[0];
+for(int i=1;i<arr.length;i++)
+{
+if(min>arr[i])
+{
+min=arr[i];
+}
+}
+System.out.println(max);
+}
+
+}
+
+*Program 23
+import java.util.Scanner; 
+class Myjava1
+{
+public static void main(String args[])
+{
+
+Scanner sc=new Scanner(System.in);
+System.out.println("Enter Arrays Size: ");
+int n=sc.nextInt();
+int arr[]=new int[n+1];
+System.out.println("Enter Arrays Elements: ");
+for(int i=0;i<n;i++)
+{
+arr[i]=sc.nextInt();
+}
+System.out.println("Enter key ");
+int key=sc.nextInt();
+System.out.println("Enter Location: ");
+int loc=sc.nextInt();
+for(int i=n;i>=loc;--i);
+{
+arr[i]=arr[i-1];
+}
+arr[loc]=key;
+System.out.println();
+for(int i=0;i<=n;i++)
+{
+System.out.println(arr[i]+ " ");
+
+}
+}
+
+}
